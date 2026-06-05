@@ -1,0 +1,7 @@
+build/
+app
+tests_app
+*.o
+*.out
+.DS_Store
+__MACOSX/
