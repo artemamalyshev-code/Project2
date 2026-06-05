@@ -14,11 +14,11 @@
  * @return Код завершения программы.
  */
 int main() {
-    std::cout << "Введите путь к файлу заметок (оставьте пустым для использования notes.txt): ";
+    std::cout << "Введите путь к файлу заметок (оставьте пустым для использования ../notes.txt): ";
     std::getline(std::cin, Path);
 
     if (Path.empty()) {
-        Path = "notes.txt";
+        Path = "../notes.txt";
     }
 
     while (true) {
